@@ -1,0 +1,1077 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shivam Power Control | Engineering, Manufacturing & Automation Solutions</title>
+  <style>
+    :root {
+      --primary-red: #b91c1c;
+      --dark-red: #8b1111;
+      --charcoal: #18181b;
+      --slate: #27272a;
+      --steel-bg: #f4f4f6;
+      --card-bg: #ffffff;
+      --border: #d4d4d8;
+      --gold-accent: #d97706;
+      --text-main: #1f2937;
+      --text-muted: #52525b;
+      --whatsapp-green: #16a34a;
+      --whatsapp-dark: #15803d;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    html,
+    body {
+      scroll-behavior: smooth;
+      overflow-x: clip;
+      max-width: 100%;
+    }
+
+    body {
+      background-color: var(--steel-bg);
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+
+    /* Top Bar */
+    .top-bar {
+      background: var(--charcoal);
+      color: #e4e4e7;
+      font-size: 0.85rem;
+      padding: 8px 5%;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      border-bottom: 2px solid var(--primary-red);
+    }
+
+    .top-bar a {
+      color: #fca5a5;
+      text-decoration: none;
+    }
+
+    /* Navigation */
+    header {
+      background: #ffffff;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+      max-width: 100%;
+    }
+
+    .nav-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      min-width: 0;
+      flex: 1 1 auto;
+    }
+
+    .brand-text {
+      min-width: 0;
+    }
+
+    .logo-img {
+      height: 150px;
+      width: auto;
+      flex-shrink: 0;
+      object-fit: contain;
+      display: block;
+      filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.18));
+    }
+
+    .brand-text h1 {
+      font-size: 2.20rem;
+      font-weight: 800;
+      color: rgb(240, 9, 9);
+      letter-spacing: 0.5px;
+      line-height: 1.1;
+      overflow-wrap: anywhere;
+    }
+
+    .brand-text h1 span {
+      color: rgb(240, 9, 9);
+    }
+
+    .brand-text p {
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+    }
+
+    nav {
+      min-width: 0;
+      max-width: 100%;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 22px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--charcoal);
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: color 0.2s;
+      white-space: nowrap;
+    }
+
+    nav a:hover {
+      color: var(--primary-red);
+    }
+
+    .btn-quote {
+      background: var(--primary-red);
+      color: #ffffff !important;
+      padding: 9px 18px;
+      border-radius: 5px;
+      font-weight: 700;
+      transition: background 0.2s;
+    }
+
+    .btn-quote:hover {
+      background: var(--dark-red);
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, #111827 0%, #1f2937 60%, #7f1d1d 100%);
+      color: #ffffff;
+      padding: 70px 20px;
+      text-align: center;
+    }
+
+    .hero-inner {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .hero-tag {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      padding: 5px 14px;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.8px;
+      margin-bottom: 18px;
+      text-transform: uppercase;
+    }
+
+    .hero h2 {
+      font-size: clamp(1.9rem, 4vw, 3rem);
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 14px;
+      text-transform: uppercase;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      color: #e5e7eb;
+      max-width: 720px;
+      margin: 0 auto 28px;
+    }
+
+    .hero-actions {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+      padding: 12px 24px;
+      border-radius: 6px;
+      font-weight: 700;
+      text-decoration: none;
+      font-size: 0.95rem;
+      transition: transform 0.15s, background 0.2s;
+    }
+
+    .btn-primary {
+      background: var(--primary-red);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: var(--dark-red);
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: #ffffff;
+      border: 1.5px solid #ffffff;
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.12);
+      transform: translateY(-2px);
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 55px 20px;
+    }
+
+    .section-banner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-bottom: 30px;
+      border-bottom: 3px solid var(--primary-red);
+      padding-bottom: 12px;
+    }
+
+    .section-banner h3 {
+      background: var(--primary-red);
+      color: #ffffff;
+      padding: 8px 18px;
+      font-size: 1.25rem;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      border-radius: 4px;
+      max-width: 100%;
+    }
+
+    .section-banner p {
+      color: var(--text-muted);
+      font-weight: 600;
+      max-width: 650px;
+      font-size: 0.95rem;
+      min-width: 0;
+      flex: 1 1 260px;
+    }
+
+    /* Filter Buttons */
+    .filter-bar {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 25px;
+    }
+
+    .filter-btn {
+      padding: 8px 16px;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--charcoal);
+      font-weight: 600;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .filter-btn.active,
+    .filter-btn:hover {
+      background: var(--charcoal);
+      color: #ffffff;
+      border-color: var(--charcoal);
+    }
+
+    /* Product Cards Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 22px;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.04);
+      transition: transform 0.2s, box-shadow 0.2s;
+      min-width: 0;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    .card-img-box {
+      height: 195px;
+      width: 100%;
+      background: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px;
+      border-bottom: 1px solid var(--border);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .card-img-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    .badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: var(--charcoal);
+      color: #ffffff;
+      font-size: 0.72rem;
+      padding: 3px 9px;
+      border-radius: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      z-index: 2;
+    }
+
+    .card-body {
+      padding: 18px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .card-body h4 {
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: var(--charcoal);
+      margin-bottom: 8px;
+      text-transform: uppercase;
+    }
+
+    .card-body p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 15px;
+    }
+
+    .card-action {
+      display: inline-block;
+      text-align: center;
+      background: #f4f4f5;
+      color: var(--primary-red);
+      border: 1px solid var(--primary-red);
+      padding: 8px 12px;
+      border-radius: 5px;
+      font-weight: 700;
+      font-size: 0.85rem;
+      text-decoration: none;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .card-action:hover {
+      background: var(--primary-red);
+      color: #ffffff;
+    }
+
+    /* Automation Section */
+    .automation-box {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-left: 6px solid var(--primary-red);
+      border-radius: 8px;
+      padding: 30px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 28px;
+      align-items: center;
+    }
+
+    .automation-box > div {
+      min-width: 0;
+    }
+
+    .automation-box h4 {
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: var(--charcoal);
+      margin-bottom: 12px;
+    }
+
+    .automation-box .card-img-box {
+      height: 260px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+    }
+
+    .feature-list {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+    }
+
+    .feature-list li {
+      padding-left: 24px;
+      position: relative;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .feature-list li::before {
+      content: "✔";
+      position: absolute;
+      left: 0;
+      color: var(--primary-red);
+      font-weight: 800;
+    }
+
+    /* About & Contact */
+    .about-contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .info-panel,
+    .form-panel {
+      background: #ffffff;
+      padding: 28px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      min-width: 0;
+    }
+
+    .info-panel h3,
+    .form-panel h3 {
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: var(--charcoal);
+      margin-bottom: 14px;
+      border-bottom: 2px solid var(--primary-red);
+      padding-bottom: 8px;
+    }
+
+    .contact-details {
+      margin-top: 18px;
+      display: grid;
+      gap: 10px;
+      font-size: 0.95rem;
+      overflow-wrap: anywhere;
+    }
+
+    .contact-details strong {
+      color: var(--charcoal);
+    }
+
+    .form-group {
+      margin-bottom: 14px;
+    }
+
+    .form-group label {
+      display: block;
+      font-weight: 600;
+      font-size: 0.9rem;
+      margin-bottom: 5px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      font-size: 0.95rem;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--primary-red);
+    }
+
+    .btn-group-submit {
+      display: grid;
+      gap: 10px;
+    }
+
+    .submit-btn {
+      width: 100%;
+      background: var(--whatsapp-green);
+      color: #ffffff;
+      border: none;
+      padding: 12px;
+      font-size: 1rem;
+      font-weight: 700;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    .submit-btn:hover {
+      background: var(--whatsapp-dark);
+    }
+
+    .submit-btn:disabled {
+      opacity: 0.7;
+      cursor: not-allowed;
+    }
+
+    #responseMessage {
+      margin-top: 14px;
+      font-weight: 600;
+      text-align: center;
+      border-radius: 5px;
+      font-size: 0.95rem;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--charcoal);
+      color: #d4d4d8;
+      text-align: center;
+      padding: 25px 20px;
+      margin-top: 40px;
+      border-top: 4px solid var(--primary-red);
+      font-size: 0.9rem;
+      overflow-wrap: anywhere;
+    }
+
+    footer a {
+      color: #fca5a5;
+      text-decoration: none;
+    }
+
+    @media (max-width: 768px) {
+      .nav-container {
+        padding: 10px 14px;
+        gap: 10px;
+      }
+
+      .logo-img {
+        height: 72px;
+      }
+
+      .brand-text h1 {
+        font-size: 1.45rem;
+      }
+
+      .brand-text p {
+        font-size: 0.65rem;
+      }
+
+      nav ul {
+        gap: 8px 12px;
+      }
+
+      nav a {
+        font-size: 0.85rem;
+      }
+
+      .btn-quote {
+        padding: 7px 12px;
+        font-size: 0.82rem;
+      }
+
+      .hero {
+        padding: 48px 16px;
+      }
+
+      .container {
+        padding: 36px 14px;
+      }
+
+      .section-banner h3 {
+        font-size: 1.05rem;
+        padding: 7px 14px;
+      }
+
+      .automation-box,
+      .info-panel,
+      .form-panel {
+        padding: 20px 16px;
+      }
+    }
+
+    @media (max-width: 440px) {
+      .logo-img {
+        height: 58px;
+      }
+
+      .brand-text h1 {
+        font-size: 1.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Contact Bar -->
+  <div class="top-bar">
+    <span>Delivering Quality & Precision Since 2006</span>
+    <span>
+      Email: <a href="mailto:shivampowercontrol@yahoo.com">shivampowercontrol@yahoo.com</a> |
+      Tel: <a href="tel:+919818863735">+91-98188 63735</a>, <a href="tel:+919818283735">+91-98182 83735</a>
+    </span>
+  </div>
+
+  <!-- Header & Navigation -->
+  <header>
+    <div class="nav-container">
+      <a href="#" class="brand">
+        <img src="images/remove bg.png" alt="Shivam Power Control SPC Logo" class="logo-img" />
+        <div class="brand-text">
+          <h1>SHIVAM <span>POWER CONTROL</span></h1>
+          <p>Engineering, Manufacturing & Automation Solutions</p>
+        </div>
+      </a>
+      <nav>
+        <ul>
+          <li><a href="#manufacturing">Manufacturing</a></li>
+          <li><a href="#automation">Automation & Services</a></li>
+          <li><a href="#trading">Trading & Distribution</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact" class="btn-quote">Request Quote</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-inner">
+      <span class="hero-tag">Trusted Industrial Partner Since 2006</span>
+      <h2>Your Trusted Industrial Partner</h2>
+      <p>
+        Robust custom-engineered hardware, precision sheet-metal enclosures, turnkey PLC/HMI automation, and authorized electrical & solar component distribution nationwide.
+      </p>
+      <div class="hero-actions">
+        <a href="#manufacturing" class="btn-primary">Explore Product Catalog</a>
+        <a href="#contact" class="btn-secondary">Get Custom Quotation</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Manufacturing Division -->
+  <section id="manufacturing" class="container">
+    <div class="section-banner">
+      <h3>Manufacturing Division</h3>
+      <p>Robust, custom-engineered hardware & machinery built for extreme durability and efficiency.</p>
+    </div>
+
+    <div class="filter-bar">
+      <button class="filter-btn active" onclick="filterProducts('all', this)">All Products</button>
+      <button class="filter-btn" onclick="filterProducts('enclosure', this)">Enclosures & Boxes</button>
+      <button class="filter-btn" onclick="filterProducts('conveyor', this)">Conveyors & Stands</button>
+      <button class="filter-btn" onclick="filterProducts('hydraulic', this)">Tanks & Panels</button>
+    </div>
+
+    <div class="grid" id="productGrid">
+      <div class="card" data-category="enclosure">
+        <div class="card-img-box">
+          <span class="badge">Manufacturing</span>
+          <img src="images/ms box 1.jpg" alt="MS Electrical Box with Orange Mounting Plate" />
+        </div>
+        <div class="card-body">
+          <div>
+            <h4>MS & SS Box Manufacturing</h4>
+            <p>Custom Mild Steel (powder-coated with mounting plate) and Stainless Steel electrical junction boxes with mounting plates.</p>
+          </div>
+          <button class="card-action" onclick="selectInquiry('MS & SS Box Manufacturing')">Inquire Now</button>
+        </div>
+      </div>
+
+      <div class="card" data-category="enclosure">
+        <div class="card-img-box">
+          <span class="badge">Manufacturing</span>
+          <img src="images/SSBox.jpg" alt="Stainless Enclosure" />
+        </div>
+        <div class="card-body">
+          <div>
+            <h4>Stainless Enclosure</h4>
+            <p>Corrosion-resistant double and single-door SS cabinets built for harsh industrial environments.</p>
+          </div>
+          <button class="card-action" onclick="selectInquiry('Stainless Enclosure')">Inquire Now</button>
+        </div>
+      </div>
+
+      <div class="card" data-category="enclosure">
+        <div class="card-img-box">
+          <span class="badge">Manufacturing</span>
+          <img src="images/SS box.webp" alt="Custom Cutout SS Box" />
+        </div>
+        <div class="card-body">
+          <div>
+            <h4>Custom Cutout SS Box</h4>
+            <p>Precision-fabricated Stainless Steel boxes with custom front cutouts for meters and switches.</p>
+          </div>
+          <button class="card-action" onclick="selectInquiry('Custom Cutout SS Box')">Inquire Now</button>
+        </div>
+      </div>
+
+      <div class="card" data-category="enclosure">
+        <div class="card-img-box">
+          <span class="badge">Manufacturing</span>
+          <img src="images/SSBox11.jpg" alt="Industrial SS Junction Box" />
+        </div>
+        <div class="card-body">
+          <div>
+            <h4>Industrial SS Junction Box</h4>
+            <p>Heavy-duty Stainless Steel enclosures with internal mounting plate and secure latch hardware.</p>
+          </div>
+          <button class="card-action" onclick="selectInquiry('Industrial SS Junction Box')">Inquire Now</button>
+        </div>
+      </div>
+
+      <div class="card" data-category="enclosure">
+        <div class="card-img-box">
+          <span class="badge">Manufacturing</span>
+          <img src="images/MSBOXCombine1.png" alt="Multi-Size Enclosure Series" />
+        </div>
+        <div class="card-body">
+          <div>
+            <h4>Multi-Size Enclosure Series</h4>
+            <p>Standard and customized enclosure configurations available across multiple sizes and door styles.</p>
+          </div>
+          <button class="card-action" onclick="selectInquiry('Multi-Size Enclosure Series')">Inquire Now</button>
+        </div>
+      </div>
+
+      <div class="card" data-category="hydraulic">
+        <div class="card-img-box">
+          <span class="badge">Manufacturing</span>
+          <img src="images/MSTank.png" alt="MS Hydraulic Tank" />
+        </div>
+        <div class="card-body">
+          <div>
+            <h4>MS Power Pack Hydraulic Tank</h4>
+            <p>Leak-tested, heavy-gauge MS hydraulic power pack reservoirs fabricated to custom capacities.</p>
+          </div>
+          <button class="card-action" onclick="selectInquiry('MS Hydraulic Tank')">Inquire Now</button>
+        </div>
+      </div>
+
+      <div class="card" data-category="hydraulic">
+        <div class="card-img-box">
+          <span class="badge">Manufacturing</span>
+          <img src="images/plc&hmi.jpg" alt="Electrical Control Panel" />
+        </div>
+        <div class="card-body">
+          <div>
+            <h4>Electrical Control Panel</h4>
+            <p>Fully wired PCC, MCC, and PLC automation panels designed for safety, reliability, and easy maintenance.</p>
+          </div>
+          <button class="card-action" onclick="selectInquiry('Electrical Control Panel')">Inquire Now</button>
+        </div>
+      </div>
+
+      <div class="card" data-category="conveyor">
+        <div class="card-img-box">
+          <span class="badge">Manufacturing</span>
+          <img src="images/solar conveyor.jpeg" alt="Solar Conveyor" />
+        </div>
+        <div class="card-body">
+          <div>
+            <h4>Solar Conveyor Manufacture</h4>
+            <p>Precision-aligned industrial conveyors engineered for solar module assembly and automated handling lines.</p>
+          </div>
+          <button class="card-action" onclick="selectInquiry('Solar Conveyor Manufacture')">Inquire Now</button>
+        </div>
+      </div>
+
+      <div class="card" data-category="conveyor">
+        <div class="card-img-box">
+          <span class="badge">Manufacturing</span>
+          <img src="images/Tstand.png" alt="T-Hand Stand" />
+        </div>
+        <div class="card-body">
+          <div>
+            <h4>T-Hand Stand</h4>
+            <p>Heavy-duty fabricated support stands for operator panels, sensors, and shop-floor workstations.</p>
+          </div>
+          <button class="card-action" onclick="selectInquiry('T-Hand Stand')">Inquire Now</button>
+        </div>
+      </div>
+
+      <div class="card" data-category="conveyor">
+        <div class="card-img-box">
+          <span class="badge">Manufacturing</span>
+          <img src="images/conveyoredit.png" alt="Transportation Conveyor" />
+        </div>
+        <div class="card-body">
+          <div>
+            <h4>Transportation Conveyor</h4>
+            <p>Motorized belt and roller conveyors tailored for continuous material handling across production floors.</p>
+          </div>
+          <button class="card-action" onclick="selectInquiry('Transportation Conveyor')">Inquire Now</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Automation & Services -->
+  <section id="automation" class="container">
+    <div class="section-banner">
+      <h3>Automation & Services</h3>
+      <p>Turnkey industrial integration, custom programming & commissioning for seamless automation.</p>
+    </div>
+
+    <div class="automation-box">
+      <div>
+        <h4>PLC & HMI Programming Service</h4>
+        <p style="margin-bottom: 16px; color: var(--text-muted);">
+          Complete control system architecture, logic development, HMI screen design, and field commissioning for industrial machinery and process lines.
+        </p>
+        <ul class="feature-list">
+          <li>Engineer's Laptop Interface & Live Diagnostics</li>
+          <li>Wired Control Panel Integration & Testing</li>
+          <li>Customized System Integration & Retrofitting</li>
+          <li>Rugged Design, Debugging & Troubleshooting</li>
+          <li>On-Site Training & Technical Support</li>
+        </ul>
+      </div>
+      <div class="card-img-box">
+        <span class="badge">Turnkey Automation</span>
+        <img src="images/plc & HMI Programming.jpg" alt="PLC Panel & Laptop Interface" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Trading & Distribution -->
+  <section id="trading" class="container">
+    <div class="section-banner">
+      <h3>Trading & Distribution</h3>
+      <p>Authorised sourcing & supply of premium electrical, solar, and automation components.</p>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <div class="card-img-box">
+          <span class="badge">Trading</span>
+          <img src="images/Solar Panel.jpg" alt="Solar Panel" />
+        </div>
+        <div class="card-body">
+          <div>
+            <h4>Solar Panel</h4>
+            <p>High-efficiency photovoltaic solar modules and balance-of-system components for industrial installations.</p>
+          </div>
+          <button class="card-action" onclick="selectInquiry('Solar Panel Supply')">Request Price</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-img-box">
+          <span class="badge">Trading</span>
+          <img src="images/combine_image_plc_vfd.png" alt="PLC & VFD" />
+        </div>
+        <div class="card-body">
+          <div>
+            <h4>PLC & VFD</h4>
+            <p>Programmable Logic Controllers and Variable Frequency Drives for precise motor speed and process control.</p>
+          </div>
+          <button class="card-action" onclick="selectInquiry('PLC & VFD Supply')">Request Price</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-img-box">
+          <span class="badge">Trading</span>
+          <img src="images/contactor.jpg" alt="Contactor" />
+        </div>
+        <div class="card-body">
+          <div>
+            <h4>Contactor</h4>
+            <p>Industrial power contactors and overload relays for reliable motor switching and load control.</p>
+          </div>
+          <button class="card-action" onclick="selectInquiry('Contactor Supply')">Request Price</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-img-box">
+          <span class="badge">Trading</span>
+          <img src="images/mcb_mccb_combine.png" alt="MCCB & MCB" />
+        </div>
+        <div class="card-body">
+          <div>
+            <h4>MCCB & MCB</h4>
+            <p>Molded Case and Miniature Circuit Breakers for dependable short-circuit and overload protection.</p>
+          </div>
+          <button class="card-action" onclick="selectInquiry('MCCB & MCB Supply')">Request Price</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-img-box">
+          <span class="badge">Trading</span>
+          <img src="images/rotary handle.jpg" alt="Rotary Handle & Sensors" />
+        </div>
+        <div class="card-body">
+          <div>
+            <h4>Rotary Handle & Sensors</h4>
+            <p>Push buttons, emergency stops, door-interlock rotary handles, and industrial proximity/photo sensors.</p>
+          </div>
+          <button class="card-action" onclick="selectInquiry('Rotary Handle & Sensors')">Request Price</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About & Contact Section -->
+  <section id="about" class="container">
+    <div class="about-contact-grid">
+      <div class="info-panel">
+        <h3>About Shivam Power Control</h3>
+        <p>
+          We are a premier manufacturer, supplier, and service provider specializing in advanced power control centers, automation systems, and special-purpose industrial equipment. Driven by quality and customer trust since 2006, we provide end-to-end support nationwide.
+        </p>
+        <div class="contact-details">
+          <div><strong>Phone / WhatsApp:</strong> +91-98188 63735, +91-98182 83735</div>
+          <div><strong>Email:</strong> shivampowercontrol@yahoo.com</div>
+          <div><strong>Website:</strong> www.shivampowercontrol.co.in</div>
+        </div>
+      </div>
+
+      <div class="form-panel" id="contact">
+        <h3>Request a Quotation</h3>
+        <form id="quoteForm" action="/submit" method="POST">
+          <div class="form-group">
+            <label for="name">Your Name / Company Name</label>
+            <input type="text" id="name" name="name" required placeholder="e.g., ABC Industries" />
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone / WhatsApp Number</label>
+            <input type="tel" id="phone" name="phone" required placeholder="e.g., +91-98XXXXXXXX" />
+          </div>
+          <div class="form-group">
+            <label for="product">Product or Service Interested In</label>
+            <input type="text" id="product" name="product" required placeholder="e.g., MS & SS Electrical Enclosure / PLC & HMI Programming / Solar Conveyor" />
+          </div>
+          <div class="form-group">
+            <label for="details">Specifications / Quantity</label>
+            <textarea id="details" name="details" rows="3" placeholder="Mention dimensions, material (MS/SS), or project requirements..."></textarea>
+          </div>
+          <div class="btn-group-submit">
+            <button type="submit" class="submit-btn">Submit Inquiry</button>
+          </div>
+          <div id="responseMessage"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p><strong>SHIVAM POWER CONTROL</strong> — Engineering, Manufacturing & Automation Solutions</p>
+    <p style="margin-top: 6px;">
+      Email: <a href="mailto:shivampowercontrol@yahoo.com">shivampowercontrol@yahoo.com</a> |
+      Tel: +91-98188 63735, +91-98182 83735 |
+      Web: www.shivampowercontrol.co.in
+    </p>
+  </footer>
+
+  <script>
+    // Filter Manufacturing Cards
+    function filterProducts(category, btn) {
+      document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+
+      const cards = document.querySelectorAll("#productGrid .card");
+      cards.forEach(card => {
+        if (category === "all" || card.dataset.category === category) {
+          card.style.display = "flex";
+        } else {
+          card.style.display = "none";
+        }
+      });
+    }
+
+    // Pre-fill product in quote form when clicking "Inquire Now" / "Request Price"
+    function selectInquiry(itemName) {
+      const productInput = document.getElementById("product");
+      productInput.value = itemName;
+      document.getElementById("contact").scrollIntoView({ behavior: "smooth" });
+      productInput.focus();
+    }
+
+    // Submit Quotation Form via fetch() without leaving the page
+    document.getElementById("quoteForm").addEventListener("submit", async function (event) {
+      event.preventDefault();
+
+      const form = event.target;
+      const submitBtn = form.querySelector(".submit-btn");
+      const responseBox = document.getElementById("responseMessage");
+      const formData = new URLSearchParams(new FormData(form));
+
+      submitBtn.disabled = true;
+      submitBtn.textContent = "Submitting...";
+      responseBox.textContent = "";
+      responseBox.removeAttribute("style");
+
+      try {
+        const response = await fetch("/submit", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/x-www-form-urlencoded"
+          },
+          body: formData.toString()
+        });
+
+        const message = await response.text();
+
+        if (response.ok) {
+          responseBox.style.padding = "10px";
+          responseBox.style.backgroundColor = "#dcfce7";
+          responseBox.style.color = "#15803d";
+          responseBox.style.border = "1px solid #86efac";
+          responseBox.textContent = message || "Thank you! Your inquiry has been submitted successfully.";
+          form.reset();
+        } else {
+          throw new Error(message || "Server returned an error.");
+        }
+      } catch (error) {
+        responseBox.style.padding = "10px";
+        responseBox.style.backgroundColor = "#fee2e2";
+        responseBox.style.color = "#b91c1c";
+        responseBox.style.border = "1px solid #fca5a5";
+        responseBox.textContent = "Failed to submit inquiry. Please try again or contact us on WhatsApp.";
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = "Submit Inquiry";
+      }
+    });
+  </script>
+</body>
+</html>
